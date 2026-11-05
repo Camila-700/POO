@@ -5,16 +5,12 @@ import (
 	"time"
 )
 
-// BLOQUE 1: ESTRUCTURA MEDICINE
-
 type Medicine struct {
 	name            string
 	manufacturer    string
 	manufactureDate string
 	shelfLife       int
 }
-
-// BLOQUE 2: GETTERS DE MEDICINE
 
 func (m Medicine) GetName() string {
 	return m.name
@@ -31,8 +27,6 @@ func (m Medicine) GetManufactureDate() string {
 func (m Medicine) GetShelfLife() int {
 	return m.shelfLife
 }
-
-// BLOQUE 3: SETTERS DE MEDICINE
 
 func (m *Medicine) SetName(name string) error {
 	if name == "" {
