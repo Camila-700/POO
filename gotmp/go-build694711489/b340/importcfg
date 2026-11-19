@@ -1,0 +1,11 @@
+# import config
+packagefile fmt=C:\Users\camil\AppData\Local\go-build\2e\2e9116b07f14eea2e34c5799372c4780909bd2840c585423ccd9cb66322e479f-d
+packagefile go/ast=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b256\_pkg_.a
+packagefile go/parser=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b263\_pkg_.a
+packagefile go/token=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b253\_pkg_.a
+packagefile golang.org/x/tools/go/analysis=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b276\_pkg_.a
+packagefile golang.org/x/tools/internal/packagepath=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b341\_pkg_.a
+packagefile golang.org/x/tools/internal/stdlib=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b293\_pkg_.a
+packagefile golang.org/x/tools/internal/versions=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b294\_pkg_.a
+packagefile os=C:\Users\camil\AppData\Local\go-build\34\346cd1810cede9f47b43a7ac74d7319de9a0d8ab8816232ae81ffce823f8ecd5-d
+packagefile strings=C:\Users\camil\AppData\Local\go-build\15\150e75aa1fa8d0fcfe9db60a54f1105924260da68bb5eed567754dd57b9947bd-d

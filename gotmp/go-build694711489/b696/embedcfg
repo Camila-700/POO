@@ -1,0 +1,10 @@
+{
+	"Patterns": {
+		"licenses.txt": [
+			"licenses.txt"
+		]
+	},
+	"Files": {
+		"licenses.txt": "C:\\Users\\camil\\go\\pkg\\mod\\golang.org\\x\\tools\\gopls@v0.24.0\\internal\\licenses\\licenses.txt"
+	}
+}

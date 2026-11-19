@@ -1,0 +1,6 @@
+# import config
+packagefile encoding/json=C:\Users\camil\Downloads\POO\gotmp\go-build3437242215\b002\_pkg_.a
+packagefile github.com/ashweeps/connecta-chat-empresarial/app-go/internal/models=C:\Users\camil\Downloads\POO\gotmp\go-build3437242215\b082\_pkg_.a
+packagefile github.com/ashweeps/connecta-chat-empresarial/app-go/internal/services=C:\Users\camil\Downloads\POO\gotmp\go-build3437242215\b083\_pkg_.a
+packagefile net/http=C:\Users\camil\AppData\Local\go-build\47\47bd595a0d5452fafe3f36c97653567a1e3347fe4f9f06e95b435448ca10d678-d
+packagefile strconv=C:\Users\camil\AppData\Local\go-build\f3\f35aeca8d2af9b8af0ad072040c22c236591eb77d86bb6e51aab87d45c3fa18d-d

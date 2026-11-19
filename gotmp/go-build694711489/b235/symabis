@@ -1,0 +1,3 @@
+def github.com/segmentio/asm/base64.decodeAVX2 ABI0
+def github.com/segmentio/asm/base64.decodeAVX2URI ABI0
+def github.com/segmentio/asm/base64.encodeAVX2 ABI0

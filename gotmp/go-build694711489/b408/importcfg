@@ -1,0 +1,13 @@
+# import config
+packagefile embed=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b338\_pkg_.a
+packagefile fmt=C:\Users\camil\AppData\Local\go-build\2e\2e9116b07f14eea2e34c5799372c4780909bd2840c585423ccd9cb66322e479f-d
+packagefile go/ast=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b256\_pkg_.a
+packagefile go/token=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b253\_pkg_.a
+packagefile go/types=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b269\_pkg_.a
+packagefile golang.org/x/tools/go/analysis=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b276\_pkg_.a
+packagefile golang.org/x/tools/go/analysis/passes/inspect=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b332\_pkg_.a
+packagefile golang.org/x/tools/go/ast/inspector=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b292\_pkg_.a
+packagefile golang.org/x/tools/gopls/internal/util/safetoken=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b300\_pkg_.a
+packagefile golang.org/x/tools/internal/analysis/analyzerutil=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b340\_pkg_.a
+packagefile iter=C:\Users\camil\AppData\Local\go-build\e3\e3cd9a53111cacdfb069380a8878ab5da5d48f6eb71d0452cecfb980b3fc6f34-d
+packagefile path/filepath=C:\Users\camil\AppData\Local\go-build\d0\d08b360d56154cd1f4444c310c2e29679e32cce988491c493c1f3dde2ce4dcd2-d

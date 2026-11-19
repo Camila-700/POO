@@ -1,0 +1,18 @@
+# import config
+packagefile context=C:\Users\camil\AppData\Local\go-build\ed\edb2ff616af70194f56868bb409a0b32f20065b519fcc9597041575c89b25f12-d
+packagefile crypto/rand=C:\Users\camil\AppData\Local\go-build\8c\8c714b5fc1b2e6a65b7ee823e199ba25ccb7b83f36d0fdfa72eae01d5c08e284-d
+packagefile crypto/sha256=C:\Users\camil\AppData\Local\go-build\1d\1deb54cda62b594b3c44351dcbac7bb73aedb913175a64dc86f19d4fb4645066-d
+packagefile encoding/base64=C:\Users\camil\AppData\Local\go-build\60\60f657392149e3c12d9d9dc0d0e6af57413d939084f5f7c50d3d9bdde2cd6257-d
+packagefile encoding/json=C:\Users\camil\AppData\Local\go-build\fe\fe6275313d08b2720bdc547186ee60c0170e9e358b161ed3c74c9a23ab47ba29-d
+packagefile errors=C:\Users\camil\AppData\Local\go-build\14\14d75c4dda2fad6b4acdfc392884176e76961715bdcd034f5784f053fc3231e9-d
+packagefile fmt=C:\Users\camil\AppData\Local\go-build\2e\2e9116b07f14eea2e34c5799372c4780909bd2840c585423ccd9cb66322e479f-d
+packagefile golang.org/x/oauth2/internal=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b230\_pkg_.a
+packagefile io=C:\Users\camil\AppData\Local\go-build\58\58a78a40aa8fbe731b799c29b3b69b63e1a9c3d494b33587f957a783b089f86c-d
+packagefile log=C:\Users\camil\AppData\Local\go-build\84\8479bd6f08d71b2eb04f07dcf9e77f5a74c9187a60ca24d976eaca91317db1f6-d
+packagefile mime=C:\Users\camil\AppData\Local\go-build\f8\f84f4ef43290892188c125391b74fb5a6998c31919cd233081960ffbe0a4255e-d
+packagefile net/http=C:\Users\camil\AppData\Local\go-build\47\47bd595a0d5452fafe3f36c97653567a1e3347fe4f9f06e95b435448ca10d678-d
+packagefile net/url=C:\Users\camil\AppData\Local\go-build\fa\fad486377c9097188cd2ac17454fdbc68f0b0e7ffa71852a1aabf13575b06a36-d
+packagefile strconv=C:\Users\camil\AppData\Local\go-build\f3\f35aeca8d2af9b8af0ad072040c22c236591eb77d86bb6e51aab87d45c3fa18d-d
+packagefile strings=C:\Users\camil\AppData\Local\go-build\15\150e75aa1fa8d0fcfe9db60a54f1105924260da68bb5eed567754dd57b9947bd-d
+packagefile sync=C:\Users\camil\AppData\Local\go-build\16\16fd85bbc418d979491fccf3629f588ee9c28294b630a6b300cb8c64cdabc409-d
+packagefile time=C:\Users\camil\AppData\Local\go-build\2f\2fd717436596ea72f8c3f1da698e18a1fa46cad004c5afa00ebe2c72cb993ebc-d

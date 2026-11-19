@@ -1,0 +1,9 @@
+# import config
+packagefile fmt=C:\Users\camil\AppData\Local\go-build\2e\2e9116b07f14eea2e34c5799372c4780909bd2840c585423ccd9cb66322e479f-d
+packagefile internal/poll=C:\Users\camil\AppData\Local\go-build\48\48098777fc531b7a32c235c36d1f5243bd615c898e62ccde72b77f97bed19b7f-d
+packagefile os=C:\Users\camil\AppData\Local\go-build\34\346cd1810cede9f47b43a7ac74d7319de9a0d8ab8816232ae81ffce823f8ecd5-d
+packagefile runtime=C:\Users\camil\AppData\Local\go-build\29\292883e28a150236013d68b33efcdde9b5a73d06408409b04fe37004817763a4-d
+packagefile slices=C:\Users\camil\AppData\Local\go-build\34\34135a7a6482364057ae15907587e819129978b00277a2316936398084303a28-d
+packagefile strconv=C:\Users\camil\AppData\Local\go-build\f3\f35aeca8d2af9b8af0ad072040c22c236591eb77d86bb6e51aab87d45c3fa18d-d
+packagefile strings=C:\Users\camil\AppData\Local\go-build\15\150e75aa1fa8d0fcfe9db60a54f1105924260da68bb5eed567754dd57b9947bd-d
+packagefile time=C:\Users\camil\AppData\Local\go-build\2f\2fd717436596ea72f8c3f1da698e18a1fa46cad004c5afa00ebe2c72cb993ebc-d

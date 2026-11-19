@@ -1,0 +1,10 @@
+{
+	"Patterns": {
+		"api.json": [
+			"api.json"
+		]
+	},
+	"Files": {
+		"api.json": "C:\\Users\\camil\\go\\pkg\\mod\\golang.org\\x\\tools\\gopls@v0.24.0\\internal\\doc\\api.json"
+	}
+}

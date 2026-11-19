@@ -1,0 +1,5 @@
+# import config
+packagefile encoding/json=C:\Users\camil\AppData\Local\go-build\fe\fe6275313d08b2720bdc547186ee60c0170e9e358b161ed3c74c9a23ab47ba29-d
+packagefile golang.org/x/tools/gopls/internal/vulncheck/osv=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b329\_pkg_.a
+packagefile io=C:\Users\camil\AppData\Local\go-build\58\58a78a40aa8fbe731b799c29b3b69b63e1a9c3d494b33587f957a783b089f86c-d
+packagefile time=C:\Users\camil\AppData\Local\go-build\2f\2fd717436596ea72f8c3f1da698e18a1fa46cad004c5afa00ebe2c72cb993ebc-d

@@ -1,0 +1,13 @@
+# import config
+packagefile context=C:\Users\camil\AppData\Local\go-build\ed\edb2ff616af70194f56868bb409a0b32f20065b519fcc9597041575c89b25f12-d
+packagefile crypto/rand=C:\Users\camil\AppData\Local\go-build\8c\8c714b5fc1b2e6a65b7ee823e199ba25ccb7b83f36d0fdfa72eae01d5c08e284-d
+packagefile encoding/binary=C:\Users\camil\AppData\Local\go-build\da\dae9e9ce17d9d246f57f3138e67a4ef57230f28347665463429dedab16a926f9-d
+packagefile fmt=C:\Users\camil\AppData\Local\go-build\2e\2e9116b07f14eea2e34c5799372c4780909bd2840c585423ccd9cb66322e479f-d
+packagefile golang.org/x/tools/internal/event=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b284\_pkg_.a
+packagefile golang.org/x/tools/internal/event/core=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b285\_pkg_.a
+packagefile golang.org/x/tools/internal/event/keys=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b286\_pkg_.a
+packagefile golang.org/x/tools/internal/event/label=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b287\_pkg_.a
+packagefile io=C:\Users\camil\AppData\Local\go-build\58\58a78a40aa8fbe731b799c29b3b69b63e1a9c3d494b33587f957a783b089f86c-d
+packagefile math/rand=C:\Users\camil\AppData\Local\go-build\b1\b1b6cd2111a599bc9ec13ca7cbc023940b3c87c6a3bf6e54d9ed329bad4c0756-d
+packagefile sync=C:\Users\camil\AppData\Local\go-build\16\16fd85bbc418d979491fccf3629f588ee9c28294b630a6b300cb8c64cdabc409-d
+packagefile sync/atomic=C:\Users\camil\AppData\Local\go-build\6b\6b00f84986873e3a675aaabab373e349f5ea6c4431114d5a45101e070ad3d181-d

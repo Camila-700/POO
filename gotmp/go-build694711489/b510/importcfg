@@ -1,0 +1,12 @@
+# import config
+packagefile fmt=C:\Users\camil\AppData\Local\go-build\2e\2e9116b07f14eea2e34c5799372c4780909bd2840c585423ccd9cb66322e479f-d
+packagefile go/ast=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b256\_pkg_.a
+packagefile golang.org/x/tools/go/analysis=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b276\_pkg_.a
+packagefile golang.org/x/tools/go/analysis/passes/inspect=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b332\_pkg_.a
+packagefile golang.org/x/tools/go/ast/inspector=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b292\_pkg_.a
+packagefile honnef.co/go/tools/analysis/code=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b427\_pkg_.a
+packagefile honnef.co/go/tools/analysis/edit=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b445\_pkg_.a
+packagefile honnef.co/go/tools/analysis/lint=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b423\_pkg_.a
+packagefile honnef.co/go/tools/analysis/report=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b446\_pkg_.a
+packagefile net/http=C:\Users\camil\AppData\Local\go-build\47\47bd595a0d5452fafe3f36c97653567a1e3347fe4f9f06e95b435448ca10d678-d
+packagefile strconv=C:\Users\camil\AppData\Local\go-build\f3\f35aeca8d2af9b8af0ad072040c22c236591eb77d86bb6e51aab87d45c3fa18d-d

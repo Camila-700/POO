@@ -1,0 +1,4 @@
+# import config
+packagefile golang.org/x/tools/gopls/internal/vulncheck/govulncheck=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b328\_pkg_.a
+packagefile golang.org/x/tools/gopls/internal/vulncheck/osv=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b329\_pkg_.a
+packagefile time=C:\Users\camil\AppData\Local\go-build\2f\2fd717436596ea72f8c3f1da698e18a1fa46cad004c5afa00ebe2c72cb993ebc-d

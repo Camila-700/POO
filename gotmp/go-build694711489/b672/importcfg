@@ -1,0 +1,11 @@
+# import config
+packagefile encoding/json=C:\Users\camil\AppData\Local\go-build\fe\fe6275313d08b2720bdc547186ee60c0170e9e358b161ed3c74c9a23ab47ba29-d
+packagefile fmt=C:\Users\camil\AppData\Local\go-build\2e\2e9116b07f14eea2e34c5799372c4780909bd2840c585423ccd9cb66322e479f-d
+packagefile golang.org/x/vuln/internal=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b651\_pkg_.a
+packagefile golang.org/x/vuln/internal/govulncheck=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b670\_pkg_.a
+packagefile golang.org/x/vuln/internal/osv=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b665\_pkg_.a
+packagefile golang.org/x/vuln/internal/traces=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b673\_pkg_.a
+packagefile io=C:\Users\camil\AppData\Local\go-build\58\58a78a40aa8fbe731b799c29b3b69b63e1a9c3d494b33587f957a783b089f86c-d
+packagefile path/filepath=C:\Users\camil\AppData\Local\go-build\d0\d08b360d56154cd1f4444c310c2e29679e32cce988491c493c1f3dde2ce4dcd2-d
+packagefile sort=C:\Users\camil\AppData\Local\go-build\ff\ff575531cbfd5499741188c536fc877388ff722f1ac502aa47c4cd6a4390666f-d
+packagefile strings=C:\Users\camil\AppData\Local\go-build\15\150e75aa1fa8d0fcfe9db60a54f1105924260da68bb5eed567754dd57b9947bd-d

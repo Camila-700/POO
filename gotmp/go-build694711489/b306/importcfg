@@ -1,0 +1,12 @@
+# import config
+packagefile go/token=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b253\_pkg_.a
+packagefile go/types=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b269\_pkg_.a
+packagefile golang.org/x/tools/go/types/objectpath=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b281\_pkg_.a
+packagefile golang.org/x/tools/gopls/internal/cache/metadata=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b296\_pkg_.a
+packagefile golang.org/x/tools/gopls/internal/util/fingerprint=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b307\_pkg_.a
+packagefile golang.org/x/tools/gopls/internal/util/frob=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b309\_pkg_.a
+packagefile golang.org/x/tools/gopls/internal/util/safetoken=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b300\_pkg_.a
+packagefile hash/crc32=C:\Users\camil\AppData\Local\go-build\b8\b81206eb213b1b8d93e0437713248bbb8e91beb99937eec7322a10e777b9bcf5-d
+packagefile slices=C:\Users\camil\AppData\Local\go-build\34\34135a7a6482364057ae15907587e819129978b00277a2316936398084303a28-d
+packagefile sync=C:\Users\camil\AppData\Local\go-build\16\16fd85bbc418d979491fccf3629f588ee9c28294b630a6b300cb8c64cdabc409-d
+packagefile sync/atomic=C:\Users\camil\AppData\Local\go-build\6b\6b00f84986873e3a675aaabab373e349f5ea6c4431114d5a45101e070ad3d181-d

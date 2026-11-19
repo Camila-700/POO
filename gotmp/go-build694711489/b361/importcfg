@@ -1,0 +1,14 @@
+# import config
+packagefile fmt=C:\Users\camil\AppData\Local\go-build\2e\2e9116b07f14eea2e34c5799372c4780909bd2840c585423ccd9cb66322e479f-d
+packagefile go/ast=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b256\_pkg_.a
+packagefile go/constant=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b270\_pkg_.a
+packagefile go/token=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b253\_pkg_.a
+packagefile go/types=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b269\_pkg_.a
+packagefile golang.org/x/tools/go/analysis=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b276\_pkg_.a
+packagefile golang.org/x/tools/go/ast/inspector=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b292\_pkg_.a
+packagefile golang.org/x/tools/internal/astutil=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b312\_pkg_.a
+packagefile golang.org/x/tools/internal/refactor=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b344\_pkg_.a
+packagefile golang.org/x/tools/internal/typeparams=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b316\_pkg_.a
+packagefile golang.org/x/tools/internal/typesinternal=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b290\_pkg_.a
+packagefile math=C:\Users\camil\AppData\Local\go-build\b7\b7ec374469d8e2da029f05ce521c3f7d4fd79e2762b50bc48155cff5dad6e0f1-d
+packagefile strings=C:\Users\camil\AppData\Local\go-build\15\150e75aa1fa8d0fcfe9db60a54f1105924260da68bb5eed567754dd57b9947bd-d

@@ -1,0 +1,6 @@
+# import config
+packagefile flag=C:\Users\camil\AppData\Local\go-build\35\35612e1156f29914633351b16b5485d8c5903cc94d9a38d3970dddeddebd8c9a-d
+packagefile golang.org/x/telemetry/internal/counter=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b083\_pkg_.a
+packagefile golang.org/x/telemetry/internal/telemetry=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b085\_pkg_.a
+packagefile path=C:\Users\camil\AppData\Local\go-build\af\af78e4c094abd8cb606015de5e524e536296fd2b6aaafc38211ccc18fbc32595-d
+packagefile runtime/debug=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b089\_pkg_.a

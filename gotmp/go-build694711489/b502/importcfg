@@ -1,0 +1,18 @@
+# import config
+packagefile errors=C:\Users\camil\AppData\Local\go-build\14\14d75c4dda2fad6b4acdfc392884176e76961715bdcd034f5784f053fc3231e9-d
+packagefile fmt=C:\Users\camil\AppData\Local\go-build\2e\2e9116b07f14eea2e34c5799372c4780909bd2840c585423ccd9cb66322e479f-d
+packagefile internal/fmtsort=C:\Users\camil\AppData\Local\go-build\b9\b929874d6d1f85037ae60a451f06ccde2e4645cfae8b6aa1b4d9275303b04aea-d
+packagefile io=C:\Users\camil\AppData\Local\go-build\58\58a78a40aa8fbe731b799c29b3b69b63e1a9c3d494b33587f957a783b089f86c-d
+packagefile io/fs=C:\Users\camil\AppData\Local\go-build\4f\4f508d2b429d9ef1c2e7c13641a3a9be17de3c13d16d18e3a523d06051dccfb5-d
+packagefile maps=C:\Users\camil\AppData\Local\go-build\ad\ade072aa0b7b5e7422b3ef5f376b3d78bbb755d6421a1795075df1223cd6f572-d
+packagefile net/url=C:\Users\camil\AppData\Local\go-build\fa\fad486377c9097188cd2ac17454fdbc68f0b0e7ffa71852a1aabf13575b06a36-d
+packagefile os=C:\Users\camil\AppData\Local\go-build\34\346cd1810cede9f47b43a7ac74d7319de9a0d8ab8816232ae81ffce823f8ecd5-d
+packagefile path=C:\Users\camil\AppData\Local\go-build\af\af78e4c094abd8cb606015de5e524e536296fd2b6aaafc38211ccc18fbc32595-d
+packagefile path/filepath=C:\Users\camil\AppData\Local\go-build\d0\d08b360d56154cd1f4444c310c2e29679e32cce988491c493c1f3dde2ce4dcd2-d
+packagefile reflect=C:\Users\camil\AppData\Local\go-build\08\087e5b9050bf03a17c16d94c6826d494b2ca67e0f3fce4d1f277dfc521fa4a4b-d
+packagefile runtime=C:\Users\camil\AppData\Local\go-build\29\292883e28a150236013d68b33efcdde9b5a73d06408409b04fe37004817763a4-d
+packagefile strings=C:\Users\camil\AppData\Local\go-build\15\150e75aa1fa8d0fcfe9db60a54f1105924260da68bb5eed567754dd57b9947bd-d
+packagefile sync=C:\Users\camil\AppData\Local\go-build\16\16fd85bbc418d979491fccf3629f588ee9c28294b630a6b300cb8c64cdabc409-d
+packagefile text/template/parse=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b503\_pkg_.a
+packagefile unicode=C:\Users\camil\AppData\Local\go-build\3d\3d21555d867e2fc983d2c9bc0b0f56a5c37410768aab34473f3960b13d49f09f-d
+packagefile unicode/utf8=C:\Users\camil\AppData\Local\go-build\a0\a016da3aaf3378b142ee0e44570e36322edc933d54e2451fb5026e5e0cea90e3-d

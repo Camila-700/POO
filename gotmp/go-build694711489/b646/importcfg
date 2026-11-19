@@ -1,0 +1,6 @@
+# import config
+packagefile io=C:\Users\camil\AppData\Local\go-build\58\58a78a40aa8fbe731b799c29b3b69b63e1a9c3d494b33587f957a783b089f86c-d
+packagefile io/fs=C:\Users\camil\AppData\Local\go-build\4f\4f508d2b429d9ef1c2e7c13641a3a9be17de3c13d16d18e3a523d06051dccfb5-d
+packagefile os=C:\Users\camil\AppData\Local\go-build\34\346cd1810cede9f47b43a7ac74d7319de9a0d8ab8816232ae81ffce823f8ecd5-d
+packagefile slices=C:\Users\camil\AppData\Local\go-build\34\34135a7a6482364057ae15907587e819129978b00277a2316936398084303a28-d
+packagefile strings=C:\Users\camil\AppData\Local\go-build\15\150e75aa1fa8d0fcfe9db60a54f1105924260da68bb5eed567754dd57b9947bd-d

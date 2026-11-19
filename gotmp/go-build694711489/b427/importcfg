@@ -1,0 +1,25 @@
+# import config
+packagefile bytes=C:\Users\camil\AppData\Local\go-build\7a\7a7b413a245992058faf285b7324309efcf7edcdf722c03921265e0a9254707d-d
+packagefile fmt=C:\Users\camil\AppData\Local\go-build\2e\2e9116b07f14eea2e34c5799372c4780909bd2840c585423ccd9cb66322e479f-d
+packagefile go/ast=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b256\_pkg_.a
+packagefile go/build/constraint=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b259\_pkg_.a
+packagefile go/constant=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b270\_pkg_.a
+packagefile go/format=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b336\_pkg_.a
+packagefile go/token=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b253\_pkg_.a
+packagefile go/types=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b269\_pkg_.a
+packagefile go/version=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b086\_pkg_.a
+packagefile golang.org/x/tools/go/analysis=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b276\_pkg_.a
+packagefile golang.org/x/tools/go/analysis/passes/inspect=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b332\_pkg_.a
+packagefile golang.org/x/tools/go/ast/inspector=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b292\_pkg_.a
+packagefile honnef.co/go/tools/analysis/facts/generated=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b428\_pkg_.a
+packagefile honnef.co/go/tools/analysis/facts/purity=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b429\_pkg_.a
+packagefile honnef.co/go/tools/analysis/facts/tokenfile=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b424\_pkg_.a
+packagefile honnef.co/go/tools/go/types/typeutil=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b432\_pkg_.a
+packagefile honnef.co/go/tools/internal/xtools-internal/analysis/typeindex=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b439\_pkg_.a
+packagefile honnef.co/go/tools/internal/xtools-internal/typesinternal/typeindex=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b440\_pkg_.a
+packagefile honnef.co/go/tools/knowledge=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b443\_pkg_.a
+packagefile honnef.co/go/tools/pattern=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b444\_pkg_.a
+packagefile iter=C:\Users\camil\AppData\Local\go-build\e3\e3cd9a53111cacdfb069380a8878ab5da5d48f6eb71d0452cecfb980b3fc6f34-d
+packagefile path/filepath=C:\Users\camil\AppData\Local\go-build\d0\d08b360d56154cd1f4444c310c2e29679e32cce988491c493c1f3dde2ce4dcd2-d
+packagefile slices=C:\Users\camil\AppData\Local\go-build\34\34135a7a6482364057ae15907587e819129978b00277a2316936398084303a28-d
+packagefile strings=C:\Users\camil\AppData\Local\go-build\15\150e75aa1fa8d0fcfe9db60a54f1105924260da68bb5eed567754dd57b9947bd-d

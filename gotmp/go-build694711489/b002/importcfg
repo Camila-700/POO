@@ -1,0 +1,15 @@
+# import config
+packagefile fmt=C:\Users\camil\AppData\Local\go-build\2e\2e9116b07f14eea2e34c5799372c4780909bd2840c585423ccd9cb66322e479f-d
+packagefile golang.org/x/sync/errgroup=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b067\_pkg_.a
+packagefile golang.org/x/sys/windows=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b069\_pkg_.a
+packagefile golang.org/x/telemetry/counter=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b080\_pkg_.a
+packagefile golang.org/x/telemetry/internal/crashmonitor=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b091\_pkg_.a
+packagefile golang.org/x/telemetry/internal/telemetry=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b085\_pkg_.a
+packagefile golang.org/x/telemetry/internal/upload=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b094\_pkg_.a
+packagefile log=C:\Users\camil\AppData\Local\go-build\84\8479bd6f08d71b2eb04f07dcf9e77f5a74c9187a60ca24d976eaca91317db1f6-d
+packagefile os=C:\Users\camil\AppData\Local\go-build\34\346cd1810cede9f47b43a7ac74d7319de9a0d8ab8816232ae81ffce823f8ecd5-d
+packagefile os/exec=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b139\_pkg_.a
+packagefile path/filepath=C:\Users\camil\AppData\Local\go-build\d0\d08b360d56154cd1f4444c310c2e29679e32cce988491c493c1f3dde2ce4dcd2-d
+packagefile sync=C:\Users\camil\AppData\Local\go-build\16\16fd85bbc418d979491fccf3629f588ee9c28294b630a6b300cb8c64cdabc409-d
+packagefile syscall=C:\Users\camil\AppData\Local\go-build\c1\c17793a6a13d8e469ee0753642c7f58a125cf4c689019689dcf5c538f06ee7dd-d
+packagefile time=C:\Users\camil\AppData\Local\go-build\2f\2fd717436596ea72f8c3f1da698e18a1fa46cad004c5afa00ebe2c72cb993ebc-d

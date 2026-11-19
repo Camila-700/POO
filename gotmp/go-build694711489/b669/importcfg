@@ -1,0 +1,6 @@
+# import config
+packagefile errors=C:\Users\camil\AppData\Local\go-build\14\14d75c4dda2fad6b4acdfc392884176e76961715bdcd034f5784f053fc3231e9-d
+packagefile net/url=C:\Users\camil\AppData\Local\go-build\fa\fad486377c9097188cd2ac17454fdbc68f0b0e7ffa71852a1aabf13575b06a36-d
+packagefile path/filepath=C:\Users\camil\AppData\Local\go-build\d0\d08b360d56154cd1f4444c310c2e29679e32cce988491c493c1f3dde2ce4dcd2-d
+packagefile runtime=C:\Users\camil\AppData\Local\go-build\29\292883e28a150236013d68b33efcdde9b5a73d06408409b04fe37004817763a4-d
+packagefile strings=C:\Users\camil\AppData\Local\go-build\15\150e75aa1fa8d0fcfe9db60a54f1105924260da68bb5eed567754dd57b9947bd-d

@@ -1,0 +1,11 @@
+# import config
+packagefile embed=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b338\_pkg_.a
+packagefile go/ast=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b256\_pkg_.a
+packagefile go/token=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b253\_pkg_.a
+packagefile golang.org/x/tools/go/analysis=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b276\_pkg_.a
+packagefile golang.org/x/tools/go/analysis/passes/inspect=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b332\_pkg_.a
+packagefile golang.org/x/tools/go/ast/inspector=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b292\_pkg_.a
+packagefile golang.org/x/tools/gopls/internal/util/cursorutil=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b403\_pkg_.a
+packagefile golang.org/x/tools/internal/analysis/analyzerutil=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b340\_pkg_.a
+packagefile golang.org/x/tools/internal/typesinternal=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b290\_pkg_.a
+packagefile strings=C:\Users\camil\AppData\Local\go-build\15\150e75aa1fa8d0fcfe9db60a54f1105924260da68bb5eed567754dd57b9947bd-d

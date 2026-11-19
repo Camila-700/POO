@@ -1,0 +1,7 @@
+# import config
+packagefile errors=C:\Users\camil\AppData\Local\go-build\14\14d75c4dda2fad6b4acdfc392884176e76961715bdcd034f5784f053fc3231e9-d
+packagefile go/ast=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b256\_pkg_.a
+packagefile go/types=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b269\_pkg_.a
+packagefile golang.org/x/tools/go/analysis=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b276\_pkg_.a
+packagefile golang.org/x/tools/internal/analysis/typeindex=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b342\_pkg_.a
+packagefile golang.org/x/tools/internal/typesinternal/typeindex=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b343\_pkg_.a

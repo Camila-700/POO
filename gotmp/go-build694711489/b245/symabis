@@ -1,0 +1,7 @@
+def github.com/segmentio/asm/ascii.EqualFoldString ABI0
+ref github.com/segmentio/asm/cpu.X86 ABI0
+ref github.com/segmentio/asm/ascii.lowerCase ABI0
+def github.com/segmentio/asm/ascii.ValidString ABI0
+ref github.com/segmentio/asm/cpu.X86 ABI0
+def github.com/segmentio/asm/ascii.ValidPrintString ABI0
+ref github.com/segmentio/asm/cpu.X86 ABI0

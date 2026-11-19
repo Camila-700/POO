@@ -1,0 +1,16 @@
+# import config
+packagefile fmt=C:\Users\camil\AppData\Local\go-build\2e\2e9116b07f14eea2e34c5799372c4780909bd2840c585423ccd9cb66322e479f-d
+packagefile go/ast=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b256\_pkg_.a
+packagefile go/build/constraint=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b259\_pkg_.a
+packagefile go/doc/comment=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b261\_pkg_.a
+packagefile go/token=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b253\_pkg_.a
+packagefile io=C:\Users\camil\AppData\Local\go-build\58\58a78a40aa8fbe731b799c29b3b69b63e1a9c3d494b33587f957a783b089f86c-d
+packagefile math=C:\Users\camil\AppData\Local\go-build\b7\b7ec374469d8e2da029f05ce521c3f7d4fd79e2762b50bc48155cff5dad6e0f1-d
+packagefile os=C:\Users\camil\AppData\Local\go-build\34\346cd1810cede9f47b43a7ac74d7319de9a0d8ab8816232ae81ffce823f8ecd5-d
+packagefile slices=C:\Users\camil\AppData\Local\go-build\34\34135a7a6482364057ae15907587e819129978b00277a2316936398084303a28-d
+packagefile strconv=C:\Users\camil\AppData\Local\go-build\f3\f35aeca8d2af9b8af0ad072040c22c236591eb77d86bb6e51aab87d45c3fa18d-d
+packagefile strings=C:\Users\camil\AppData\Local\go-build\15\150e75aa1fa8d0fcfe9db60a54f1105924260da68bb5eed567754dd57b9947bd-d
+packagefile sync=C:\Users\camil\AppData\Local\go-build\16\16fd85bbc418d979491fccf3629f588ee9c28294b630a6b300cb8c64cdabc409-d
+packagefile text/tabwriter=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b314\_pkg_.a
+packagefile unicode=C:\Users\camil\AppData\Local\go-build\3d\3d21555d867e2fc983d2c9bc0b0f56a5c37410768aab34473f3960b13d49f09f-d
+packagefile unicode/utf8=C:\Users\camil\AppData\Local\go-build\a0\a016da3aaf3378b142ee0e44570e36322edc933d54e2451fb5026e5e0cea90e3-d

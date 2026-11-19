@@ -1,0 +1,6 @@
+# import config
+packagefile golang.org/x/tools/go/analysis=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b276\_pkg_.a
+packagefile golang.org/x/tools/go/analysis/passes/inspect=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b332\_pkg_.a
+packagefile golang.org/x/tools/go/ast/inspector=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b292\_pkg_.a
+packagefile golang.org/x/tools/internal/typesinternal/typeindex=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b343\_pkg_.a
+packagefile reflect=C:\Users\camil\AppData\Local\go-build\08\087e5b9050bf03a17c16d94c6826d494b2ca67e0f3fce4d1f277dfc521fa4a4b-d

@@ -1,0 +1,6 @@
+# import config
+packagefile errors=C:\Users\camil\AppData\Local\go-build\14\14d75c4dda2fad6b4acdfc392884176e76961715bdcd034f5784f053fc3231e9-d
+packagefile math/rand=C:\Users\camil\AppData\Local\go-build\b1\b1b6cd2111a599bc9ec13ca7cbc023940b3c87c6a3bf6e54d9ed329bad4c0756-d
+packagefile os=C:\Users\camil\AppData\Local\go-build\34\346cd1810cede9f47b43a7ac74d7319de9a0d8ab8816232ae81ffce823f8ecd5-d
+packagefile syscall=C:\Users\camil\AppData\Local\go-build\c1\c17793a6a13d8e469ee0753642c7f58a125cf4c689019689dcf5c538f06ee7dd-d
+packagefile time=C:\Users\camil\AppData\Local\go-build\2f\2fd717436596ea72f8c3f1da698e18a1fa46cad004c5afa00ebe2c72cb993ebc-d

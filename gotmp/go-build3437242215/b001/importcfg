@@ -1,0 +1,10 @@
+# import config
+packagefile encoding/json=C:\Users\camil\Downloads\POO\gotmp\go-build3437242215\b002\_pkg_.a
+packagefile flag=C:\Users\camil\Downloads\POO\gotmp\go-build3437242215\b080\_pkg_.a
+packagefile fmt=C:\Users\camil\AppData\Local\go-build\2e\2e9116b07f14eea2e34c5799372c4780909bd2840c585423ccd9cb66322e479f-d
+packagefile github.com/ashweeps/connecta-chat-empresarial/app-go/internal/handlers=C:\Users\camil\Downloads\POO\gotmp\go-build3437242215\b081\_pkg_.a
+packagefile github.com/ashweeps/connecta-chat-empresarial/app-go/internal/services=C:\Users\camil\Downloads\POO\gotmp\go-build3437242215\b083\_pkg_.a
+packagefile log=C:\Users\camil\AppData\Local\go-build\84\8479bd6f08d71b2eb04f07dcf9e77f5a74c9187a60ca24d976eaca91317db1f6-d
+packagefile net/http=C:\Users\camil\AppData\Local\go-build\47\47bd595a0d5452fafe3f36c97653567a1e3347fe4f9f06e95b435448ca10d678-d
+packagefile time=C:\Users\camil\AppData\Local\go-build\2f\2fd717436596ea72f8c3f1da698e18a1fa46cad004c5afa00ebe2c72cb993ebc-d
+packagefile runtime=C:\Users\camil\AppData\Local\go-build\29\292883e28a150236013d68b33efcdde9b5a73d06408409b04fe37004817763a4-d

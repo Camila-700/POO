@@ -1,0 +1,5 @@
+# import config
+packagefile encoding/base64=C:\Users\camil\AppData\Local\go-build\60\60f657392149e3c12d9d9dc0d0e6af57413d939084f5f7c50d3d9bdde2cd6257-d
+packagefile github.com/segmentio/asm/cpu=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b236\_pkg_.a
+packagefile github.com/segmentio/asm/cpu/x86=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b241\_pkg_.a
+packagefile github.com/segmentio/asm/internal/unsafebytes=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b242\_pkg_.a

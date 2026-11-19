@@ -1,0 +1,18 @@
+# import config
+packagefile bytes=C:\Users\camil\AppData\Local\go-build\7a\7a7b413a245992058faf285b7324309efcf7edcdf722c03921265e0a9254707d-d
+packagefile context=C:\Users\camil\AppData\Local\go-build\ed\edb2ff616af70194f56868bb409a0b32f20065b519fcc9597041575c89b25f12-d
+packagefile fmt=C:\Users\camil\AppData\Local\go-build\2e\2e9116b07f14eea2e34c5799372c4780909bd2840c585423ccd9cb66322e479f-d
+packagefile go/ast=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b256\_pkg_.a
+packagefile go/doc/comment=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b261\_pkg_.a
+packagefile go/token=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b253\_pkg_.a
+packagefile go/types=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b269\_pkg_.a
+packagefile golang.org/x/tools/go/types/objectpath=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b281\_pkg_.a
+packagefile golang.org/x/tools/gopls/internal/cache=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b254\_pkg_.a
+packagefile golang.org/x/tools/gopls/internal/cache/metadata=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b296\_pkg_.a
+packagefile golang.org/x/tools/gopls/internal/file=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b322\_pkg_.a
+packagefile golang.org/x/tools/gopls/internal/protocol=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b297\_pkg_.a
+packagefile golang.org/x/tools/gopls/internal/util/asm=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b321\_pkg_.a
+packagefile golang.org/x/tools/internal/event=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b284\_pkg_.a
+packagefile golang.org/x/tools/internal/typesinternal=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b290\_pkg_.a
+packagefile slices=C:\Users\camil\AppData\Local\go-build\34\34135a7a6482364057ae15907587e819129978b00277a2316936398084303a28-d
+packagefile strings=C:\Users\camil\AppData\Local\go-build\15\150e75aa1fa8d0fcfe9db60a54f1105924260da68bb5eed567754dd57b9947bd-d

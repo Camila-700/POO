@@ -1,0 +1,7 @@
+# import config
+packagefile fmt=C:\Users\camil\AppData\Local\go-build\2e\2e9116b07f14eea2e34c5799372c4780909bd2840c585423ccd9cb66322e479f-d
+packagefile golang.org/x/tools/gopls/internal/util/constraints=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b631\_pkg_.a
+packagefile iter=C:\Users\camil\AppData\Local\go-build\e3\e3cd9a53111cacdfb069380a8878ab5da5d48f6eb71d0452cecfb980b3fc6f34-d
+packagefile math/rand=C:\Users\camil\AppData\Local\go-build\b1\b1b6cd2111a599bc9ec13ca7cbc023940b3c87c6a3bf6e54d9ed329bad4c0756-d
+packagefile strings=C:\Users\camil\AppData\Local\go-build\15\150e75aa1fa8d0fcfe9db60a54f1105924260da68bb5eed567754dd57b9947bd-d
+packagefile sync/atomic=C:\Users\camil\AppData\Local\go-build\6b\6b00f84986873e3a675aaabab373e349f5ea6c4431114d5a45101e070ad3d181-d

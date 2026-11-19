@@ -1,0 +1,8 @@
+# import config
+packagefile cmp=C:\Users\camil\AppData\Local\go-build\81\81fba96c15bb64bd5c5a47d241bb99d3011abcdb2a94bed1b3547672bc59dc95-d
+packagefile container/heap=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b255\_pkg_.a
+packagefile fmt=C:\Users\camil\AppData\Local\go-build\2e\2e9116b07f14eea2e34c5799372c4780909bd2840c585423ccd9cb66322e479f-d
+packagefile golang.org/x/tools/internal/graph=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b420\_pkg_.a
+packagefile log=C:\Users\camil\AppData\Local\go-build\84\8479bd6f08d71b2eb04f07dcf9e77f5a74c9187a60ca24d976eaca91317db1f6-d
+packagefile maps=C:\Users\camil\AppData\Local\go-build\ad\ade072aa0b7b5e7422b3ef5f376b3d78bbb755d6421a1795075df1223cd6f572-d
+packagefile slices=C:\Users\camil\AppData\Local\go-build\34\34135a7a6482364057ae15907587e819129978b00277a2316936398084303a28-d

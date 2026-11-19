@@ -1,0 +1,10 @@
+{
+	"Patterns": {
+		"doc.go": [
+			"doc.go"
+		]
+	},
+	"Files": {
+		"doc.go": "C:\\Users\\camil\\go\\pkg\\mod\\golang.org\\x\\tools\\gopls@v0.24.0\\internal\\analysis\\embeddirective\\doc.go"
+	}
+}

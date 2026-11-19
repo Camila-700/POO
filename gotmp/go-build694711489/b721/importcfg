@@ -1,0 +1,15 @@
+# import config
+packagefile bytes=C:\Users\camil\AppData\Local\go-build\7a\7a7b413a245992058faf285b7324309efcf7edcdf722c03921265e0a9254707d-d
+packagefile context=C:\Users\camil\AppData\Local\go-build\ed\edb2ff616af70194f56868bb409a0b32f20065b519fcc9597041575c89b25f12-d
+packagefile fmt=C:\Users\camil\AppData\Local\go-build\2e\2e9116b07f14eea2e34c5799372c4780909bd2840c585423ccd9cb66322e479f-d
+packagefile golang.org/x/sync/errgroup=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b067\_pkg_.a
+packagefile golang.org/x/tools/gopls/internal/cache=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b254\_pkg_.a
+packagefile golang.org/x/tools/gopls/internal/vulncheck=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b327\_pkg_.a
+packagefile golang.org/x/tools/gopls/internal/vulncheck/govulncheck=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b328\_pkg_.a
+packagefile golang.org/x/tools/gopls/internal/vulncheck/osv=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b329\_pkg_.a
+packagefile golang.org/x/vuln/scan=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b648\_pkg_.a
+packagefile io=C:\Users\camil\AppData\Local\go-build\58\58a78a40aa8fbe731b799c29b3b69b63e1a9c3d494b33587f957a783b089f86c-d
+packagefile os=C:\Users\camil\AppData\Local\go-build\34\346cd1810cede9f47b43a7ac74d7319de9a0d8ab8816232ae81ffce823f8ecd5-d
+packagefile os/exec=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b139\_pkg_.a
+packagefile sort=C:\Users\camil\AppData\Local\go-build\ff\ff575531cbfd5499741188c536fc877388ff722f1ac502aa47c4cd6a4390666f-d
+packagefile time=C:\Users\camil\AppData\Local\go-build\2f\2fd717436596ea72f8c3f1da698e18a1fa46cad004c5afa00ebe2c72cb993ebc-d

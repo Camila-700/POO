@@ -1,0 +1,10 @@
+# import config
+packagefile context=C:\Users\camil\AppData\Local\go-build\ed\edb2ff616af70194f56868bb409a0b32f20065b519fcc9597041575c89b25f12-d
+packagefile fmt=C:\Users\camil\AppData\Local\go-build\2e\2e9116b07f14eea2e34c5799372c4780909bd2840c585423ccd9cb66322e479f-d
+packagefile golang.org/x/tools/internal/event=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b284\_pkg_.a
+packagefile golang.org/x/tools/internal/event/core=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b285\_pkg_.a
+packagefile golang.org/x/tools/internal/event/keys=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b286\_pkg_.a
+packagefile golang.org/x/tools/internal/event/label=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b287\_pkg_.a
+packagefile sort=C:\Users\camil\AppData\Local\go-build\ff\ff575531cbfd5499741188c536fc877388ff722f1ac502aa47c4cd6a4390666f-d
+packagefile sync=C:\Users\camil\AppData\Local\go-build\16\16fd85bbc418d979491fccf3629f588ee9c28294b630a6b300cb8c64cdabc409-d
+packagefile time=C:\Users\camil\AppData\Local\go-build\2f\2fd717436596ea72f8c3f1da698e18a1fa46cad004c5afa00ebe2c72cb993ebc-d

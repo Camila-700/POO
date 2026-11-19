@@ -1,0 +1,20 @@
+{
+	"Patterns": {
+		"assets/*": [
+			"assets/common.css",
+			"assets/common.js",
+			"assets/favicon.ico",
+			"assets/go-logo-blue.svg",
+			"assets/splitpkg.css",
+			"assets/splitpkg.js"
+		]
+	},
+	"Files": {
+		"assets/common.css": "C:\\Users\\camil\\go\\pkg\\mod\\golang.org\\x\\tools\\gopls@v0.24.0\\internal\\server\\assets\\common.css",
+		"assets/common.js": "C:\\Users\\camil\\go\\pkg\\mod\\golang.org\\x\\tools\\gopls@v0.24.0\\internal\\server\\assets\\common.js",
+		"assets/favicon.ico": "C:\\Users\\camil\\go\\pkg\\mod\\golang.org\\x\\tools\\gopls@v0.24.0\\internal\\server\\assets\\favicon.ico",
+		"assets/go-logo-blue.svg": "C:\\Users\\camil\\go\\pkg\\mod\\golang.org\\x\\tools\\gopls@v0.24.0\\internal\\server\\assets\\go-logo-blue.svg",
+		"assets/splitpkg.css": "C:\\Users\\camil\\go\\pkg\\mod\\golang.org\\x\\tools\\gopls@v0.24.0\\internal\\server\\assets\\splitpkg.css",
+		"assets/splitpkg.js": "C:\\Users\\camil\\go\\pkg\\mod\\golang.org\\x\\tools\\gopls@v0.24.0\\internal\\server\\assets\\splitpkg.js"
+	}
+}

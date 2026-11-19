@@ -1,0 +1,15 @@
+# import config
+packagefile fmt=C:\Users\camil\AppData\Local\go-build\2e\2e9116b07f14eea2e34c5799372c4780909bd2840c585423ccd9cb66322e479f-d
+packagefile go/constant=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b270\_pkg_.a
+packagefile go/token=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b253\_pkg_.a
+packagefile go/types=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b269\_pkg_.a
+packagefile golang.org/x/exp/typeparams=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b431\_pkg_.a
+packagefile golang.org/x/tools/go/analysis=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b276\_pkg_.a
+packagefile honnef.co/go/tools/analysis/dfa=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b566\_pkg_.a
+packagefile honnef.co/go/tools/analysis/dfa/dense=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b567\_pkg_.a
+packagefile honnef.co/go/tools/go/ir=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b430\_pkg_.a
+packagefile honnef.co/go/tools/go/types/typeutil=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b432\_pkg_.a
+packagefile honnef.co/go/tools/internal/passes/buildir=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b438\_pkg_.a
+packagefile reflect=C:\Users\camil\AppData\Local\go-build\08\087e5b9050bf03a17c16d94c6826d494b2ca67e0f3fce4d1f277dfc521fa4a4b-d
+packagefile slices=C:\Users\camil\AppData\Local\go-build\34\34135a7a6482364057ae15907587e819129978b00277a2316936398084303a28-d
+packagefile strings=C:\Users\camil\AppData\Local\go-build\15\150e75aa1fa8d0fcfe9db60a54f1105924260da68bb5eed567754dd57b9947bd-d

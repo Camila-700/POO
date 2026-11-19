@@ -1,0 +1,10 @@
+{
+	"Patterns": {
+		"instructions.md": [
+			"instructions.md"
+		]
+	},
+	"Files": {
+		"instructions.md": "C:\\Users\\camil\\go\\pkg\\mod\\golang.org\\x\\tools\\gopls@v0.24.0\\internal\\mcp\\instructions.md"
+	}
+}

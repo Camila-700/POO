@@ -1,0 +1,6 @@
+# import config
+packagefile fmt=C:\Users\camil\AppData\Local\go-build\2e\2e9116b07f14eea2e34c5799372c4780909bd2840c585423ccd9cb66322e479f-d
+packagefile math/bits=C:\Users\camil\AppData\Local\go-build\78\78156212e0fd6f63d8d0492af28514397817069781d542e75a1587e3589806cc-d
+packagefile strconv=C:\Users\camil\AppData\Local\go-build\f3\f35aeca8d2af9b8af0ad072040c22c236591eb77d86bb6e51aab87d45c3fa18d-d
+packagefile strings=C:\Users\camil\AppData\Local\go-build\15\150e75aa1fa8d0fcfe9db60a54f1105924260da68bb5eed567754dd57b9947bd-d
+packagefile sync/atomic=C:\Users\camil\AppData\Local\go-build\6b\6b00f84986873e3a675aaabab373e349f5ea6c4431114d5a45101e070ad3d181-d

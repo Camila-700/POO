@@ -1,0 +1,9 @@
+# import config
+packagefile go/constant=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b270\_pkg_.a
+packagefile golang.org/x/tools/go/analysis=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b276\_pkg_.a
+packagefile honnef.co/go/tools/analysis/callcheck=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b498\_pkg_.a
+packagefile honnef.co/go/tools/analysis/lint=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b423\_pkg_.a
+packagefile honnef.co/go/tools/internal/passes/buildir=C:\Users\camil\Downloads\POO\gotmp\go-build694711489\b438\_pkg_.a
+packagefile net=C:\Users\camil\AppData\Local\go-build\89\899da49a6c787c59781ba5d8732c8c5a33b93a2377db2041362dd35ab5e852b7-d
+packagefile strconv=C:\Users\camil\AppData\Local\go-build\f3\f35aeca8d2af9b8af0ad072040c22c236591eb77d86bb6e51aab87d45c3fa18d-d
+packagefile strings=C:\Users\camil\AppData\Local\go-build\15\150e75aa1fa8d0fcfe9db60a54f1105924260da68bb5eed567754dd57b9947bd-d

@@ -1,0 +1,10 @@
+{
+	"Patterns": {
+		"splitpkg.html.tmpl": [
+			"splitpkg.html.tmpl"
+		]
+	},
+	"Files": {
+		"splitpkg.html.tmpl": "C:\\Users\\camil\\go\\pkg\\mod\\golang.org\\x\\tools\\gopls@v0.24.0\\internal\\golang\\splitpkg\\splitpkg.html.tmpl"
+	}
+}
